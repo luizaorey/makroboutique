@@ -3,83 +3,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fdf2e8">
+<meta name="theme-color" content="#f5f0e9">
 <meta name="robots" content="noindex">
-<title>Makro Boutique · Avalie no Google</title>
+<title>Makro Boutique · Avalie nosso atendimento</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="logo.png">
 <style>
-  :root{--fundo:#fdf2e8;--vinho:#6b0624;--texto:#74503f}
+  :root{--marfim:#f5f0e9;--pedra:#fcfaf7;--tinta:#5a4446;--vinho:#56061e;--ouro:#9c8054;--champanhe:#b39a72}
   *{box-sizing:border-box;margin:0;padding:0}
-  html{background:var(--fundo)}
+  html{background:var(--marfim)}
   body{
-    font-family:'Google Sans',-apple-system,BlinkMacSystemFont,Roboto,sans-serif;color:var(--texto);
-    min-height:100vh;min-height:100svh;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;
-    padding:max(24px,env(safe-area-inset-top)) 26px max(24px,env(safe-area-inset-bottom));
+    font:400 17px/1.55 Jost,-apple-system,BlinkMacSystemFont,Roboto,sans-serif;color:var(--tinta);
+    min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;
+    padding:max(clamp(28px,7svh,64px),env(safe-area-inset-top)) 28px max(clamp(20px,4svh,36px),env(safe-area-inset-bottom));
     -webkit-font-smoothing:antialiased;
   }
-  h1{width:100%;display:flex;justify-content:center}
-  h1 img{display:block;width:min(232px,64vw);height:auto;aspect-ratio:912/253}
-  a{text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent;
-    border:1.5px solid var(--vinho);transition:transform .12s,background-color .12s}
-  a:active{transform:scale(.98);background:rgba(107,6,36,.06)}
-  a:focus-visible{outline:3px solid var(--vinho);outline-offset:3px}
+  .logo{display:block;width:min(220px,62vw);height:auto;aspect-ratio:912/253}
+  main{flex:1;width:100%;max-width:340px;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,4svh,40px) 0}
+  a{text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+  a:focus-visible{outline:2px solid var(--vinho);outline-offset:6px}
 
-  .avaliar{width:100%;max-width:340px;border-radius:32px;margin-top:clamp(32px,9svh,78px);
-    padding:24px 20px 22px;display:flex;flex-direction:column;align-items:center}
-  .estrelas{display:flex;justify-content:space-between;width:100%;max-width:274px}
-  .estrelas svg{width:48px;height:48px;fill:none;stroke:var(--vinho);stroke-width:2.2;stroke-linejoin:round}
-  .g{width:86px;height:86px;margin-top:22px}
-  .avaliar span{margin-top:12px;font-size:26px;line-height:1.25;white-space:nowrap}
+  h1{font-family:Marcellus,'Times New Roman',serif;font-weight:400;font-size:clamp(30px,10vw,40px);line-height:1.15;
+    color:var(--vinho);text-wrap:balance}
+  main p{margin-top:12px;font-weight:300;font-size:18px;text-wrap:balance}
 
-  .contato{margin-top:clamp(28px,8svh,72px);width:100%;max-width:282px;min-height:66px;border-radius:24px;
-    display:flex;align-items:center;justify-content:center;gap:16px;font-size:23px;white-space:nowrap}
-  .contato svg{width:42px;height:38px;flex:none;fill:none;stroke:var(--vinho);stroke-width:2;
-    stroke-linecap:round;stroke-linejoin:round}
+  /* Estrelas e botão formam um único toque, que abre a avaliação no Google */
+  .avaliar{display:block;margin-top:clamp(24px,5svh,48px)}
+  .estrelas{display:flex;justify-content:space-between;max-width:300px;margin:0 auto}
+  .estrelas svg{width:min(52px,14vw);height:auto;fill:none;stroke:var(--ouro);stroke-width:1.8;stroke-linejoin:round;
+    animation:surgir .5s cubic-bezier(.2,.8,.3,1.2) both}
+  .estrelas svg:nth-child(2){animation-delay:.1s}
+  .estrelas svg:nth-child(3){animation-delay:.2s}
+  .estrelas svg:nth-child(4){animation-delay:.3s}
+  .estrelas svg:nth-child(5){animation-delay:.4s}
+  @keyframes surgir{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 
-  @media(max-width:350px){
-    body{padding-left:16px;padding-right:16px}
-    .avaliar span{font-size:23px}
-    .estrelas svg{width:42px;height:42px}
-    .contato{font-size:21px}
+  .botao{display:flex;align-items:center;justify-content:center;gap:14px;min-height:62px;margin-top:clamp(22px,4svh,36px);
+    background:var(--vinho);color:var(--pedra);border-radius:3px;font-size:19px;font-weight:400;letter-spacing:.02em;
+    transition:transform .12s,background-color .2s}
+  .botao i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff}
+  .botao i svg{width:20px;height:20px}
+  .avaliar:hover .botao{background:#3d0415}
+  .avaliar:active .botao{transform:scale(.98)}
+
+  footer{width:100%;max-width:340px}
+  .contato{display:flex;align-items:center;justify-content:center;gap:12px;min-height:56px;border:1px solid var(--champanhe);
+    border-radius:3px;color:var(--vinho);font-size:17px;transition:transform .12s,background-color .2s}
+  .contato:active{transform:scale(.98);background:rgba(86,6,30,.06)}
+  .contato svg{width:24px;height:24px;fill:none;stroke:var(--vinho);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  footer small{display:block;margin-top:clamp(14px,3svh,24px);font-size:14px;font-weight:300}
+
+  @media(max-height:600px){
+    body{padding-top:20px}
+    .logo{width:170px}
+    main{padding:14px 0}
+    main p{font-size:16px;margin-top:8px}
+    .botao{min-height:54px}
+    .contato{min-height:48px}
+    footer small{margin-top:10px}
   }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<h1><img src="logo.png" width="912" height="253" alt="Makro Boutique"></h1>
+<img class="logo" src="logo.png" width="912" height="253" alt="Makro Boutique">
 
-<!-- Link de avaliação da unidade (Place ID da ficha no Google Maps) -->
-<!-- Link oficial do Perfil da Empresa. Abre em outra aba para esta página continuar aberta (o cliente volta e salva o contato) -->
-<a class="avaliar" href="https://g.page/r/CUIF9vgkvbeUEBM/review" target="_blank" rel="noopener">
-  <div class="estrelas" aria-hidden="true">
-    <svg viewBox="0 0 48 48"><path id="e" d="M24 3.5l5.6 14.3 15.3.9-11.900 9.7 3.900 14.9L24 35l-12.900 8.300L15 28.400 3.100 18.700l15.300-.900z"/></svg>
-    <svg viewBox="0 0 48 48"><use href="#e"/></svg>
-    <svg viewBox="0 0 48 48"><use href="#e"/></svg>
-    <svg viewBox="0 0 48 48"><use href="#e"/></svg>
-    <svg viewBox="0 0 48 48"><use href="#e"/></svg>
-  </div>
-  <svg class="g" viewBox="0 0 48 48" aria-hidden="true">
-    <path fill="#EA4335" d="M24 9.5c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/>
-    <path fill="#4285F4" d="M46.980 24.550c0-1.570-.150-3.090-.380-4.550H24v9.020h12.940c-.580 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/>
-    <path fill="#FBBC05" d="M10.530 28.590c-.480-1.450-.760-2.990-.760-4.590s.270-3.140.760-4.590l-7.980-6.190C.920 16.460 0 20.120 0 24c0 3.880.920 7.540 2.560 10.780l7.970-6.190z"/>
-    <path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/>
-  </svg>
-  <span>Avalie no Google</span>
-</a>
+<main>
+  <h1>Avalie nosso atendimento</h1>
+  <p>Sua opinião é muito importante para nós.</p>
 
-<a class="contato" href="makro-boutique.vcf">
-  <svg viewBox="0 0 42 38" aria-hidden="true">
-    <rect x="8" y="2" width="31" height="34" rx="5"/>
-    <path d="M3 9h9M3 19h9M3 29h9"/>
-    <circle cx="25" cy="14" r="5"/>
-    <path d="M16.500 29c0-5 3.800-8 8.500-8s8.500 3 8.500 8"/>
-  </svg>
-  Salvar contato
-</a>
+  <!-- Link oficial do Perfil da Empresa. Abre em outra aba para a cliente poder voltar e salvar o contato -->
+  <a class="avaliar" href="https://g.page/r/CUIF9vgkvbeUEBM/review" target="_blank" rel="noopener" aria-label="Avaliar a Makro Boutique no Google">
+    <span class="estrelas" aria-hidden="true">
+      <svg viewBox="0 0 48 48"><path id="estrela" d="M24 4l5.900 13.100 14.300 1.500-10.700 9.600 3 14.100L24 35.100 11.500 42.300l3-14.100L3.800 18.600l14.300-1.500z"/></svg>
+      <svg viewBox="0 0 48 48"><use href="#estrela"/></svg>
+      <svg viewBox="0 0 48 48"><use href="#estrela"/></svg>
+      <svg viewBox="0 0 48 48"><use href="#estrela"/></svg>
+      <svg viewBox="0 0 48 48"><use href="#estrela"/></svg>
+    </span>
+    <span class="botao">
+      <i aria-hidden="true">
+        <svg viewBox="0 0 48 48">
+          <path fill="#EA4335" d="M24 9.5c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/>
+          <path fill="#4285F4" d="M46.980 24.550c0-1.570-.150-3.090-.380-4.550H24v9.020h12.940c-.580 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/>
+          <path fill="#FBBC05" d="M10.530 28.590c-.480-1.450-.760-2.990-.760-4.590s.270-3.140.760-4.590l-7.980-6.190C.920 16.460 0 20.120 0 24c0 3.880.920 7.540 2.560 10.780l7.970-6.190z"/>
+          <path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/>
+        </svg>
+      </i>
+      Avaliar no Google
+    </span>
+  </a>
+</main>
+
+<footer>
+  <a class="contato" href="makro-boutique.vcf">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="9.500" cy="8" r="4"/>
+      <path d="M2.500 20.500c0-4.200 3.100-6.500 7-6.500s7 2.300 7 6.500M19 7v6M16 10h6"/>
+    </svg>
+    Salvar contato
+  </a>
+  <small>Desde 1975 em Candeias</small>
+</footer>
 
 </body>
 </html>
