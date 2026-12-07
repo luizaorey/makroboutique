@@ -94,7 +94,8 @@
   .visita .botao{border-color:var(--champanhe);color:var(--marfim)}
   .visita .botao:hover,.visita .botao.cheio{background:var(--marfim);border-color:var(--marfim);color:var(--vinho)}
   .visita a:focus-visible{outline-color:var(--marfim)}
-  .visita .acoes{margin-top:56px}
+  .visita .acoes{margin-top:40px}
+  .mapa{display:block;width:100%;max-width:880px;height:clamp(300px,42vw,420px);margin:56px auto 0;border:0;background:var(--marfim)}
 
   footer{text-align:center;padding:72px var(--lado) max(56px,env(safe-area-inset-bottom))}
   footer img{width:min(240px,60%);margin:0 auto}
@@ -177,6 +178,8 @@
         <tr><th scope="row">Domingo</th><td>Fechado</td></tr>
       </table>
     </div>
+    <iframe class="mapa" title="Mapa com a localização da Makro Boutique" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q=Makro+Boutique,+Rua+Dois+de+Fevereiro,+51,+Candeias+-+BA&amp;z=17&amp;hl=pt-BR&amp;output=embed"></iframe>
     <div class="acoes">
       <a class="botao cheio" href="https://www.google.com/maps/search/?api=1&amp;query=Makro+Boutique&amp;query_place_id=ChIJX2f_DxRxFgcRQgX2-CS9t5Q">Como chegar</a>
       <a class="botao" data-whats href="https://wa.me/5571994013315">Falar no WhatsApp</a>
