@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vestidos de festa, plus size e casuais em Candeias-BA | Makro Boutique</title>
+<meta name="description" content="Vestidos de festa, plus size e do dia a dia em Candeias, com clientes de Santo Amaro, São Sebastião do Passé, Madre de Deus e São Francisco do Conde.">
+<link rel="canonical" href="https://www.makroboutique.com.br/vestidos/">
+<meta name="theme-color" content="#f5f0e9">
+<meta property="og:title" content="Vestidos na Makro Boutique, Candeias-BA">
+<meta property="og:image" content="https://www.makroboutique.com.br/img/capa.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+  :root{--marfim:#f5f0e9;--pedra:#fcfaf7;--tinta:#2a1a1d;--vinho:#56061e;--champanhe:#b39a72;--lado:clamp(24px,6vw,96px)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--marfim);color:var(--tinta);font:400 18px/1.7 Jost,-apple-system,BlinkMacSystemFont,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;width:100%;height:auto}
+  a{color:inherit}
+  a:focus-visible{outline:2px solid var(--vinho);outline-offset:4px}
+  h1,h2{font-family:Marcellus,'Times New Roman',serif;font-weight:400;line-height:1.18;color:var(--vinho);text-wrap:balance}
+  h1{font-size:clamp(32px,3.6vw,52px)}
+  h2{font-size:clamp(30px,3.4vw,46px)}
+
+  .botao{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 34px;border:1px solid var(--vinho);
+    text-decoration:none;font-weight:400;font-size:16px;letter-spacing:.04em;color:var(--vinho);transition:background-color .25s,color .25s}
+  .botao:hover{background:var(--vinho);color:var(--pedra)}
+  .botao.cheio{background:var(--vinho);color:var(--pedra)}
+  .botao.cheio:hover{background:#3d0415}
+  .discreto{font-weight:400;color:var(--vinho);text-underline-offset:7px;text-decoration-thickness:1px;text-decoration-color:var(--champanhe)}
+  .acoes{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 32px;margin-top:38px}
+
+  /* Abertura: a marca de um lado, a peça do outro */
+  .abertura{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;min-height:100svh}
+  .marca{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px var(--lado)}
+  .marca .logo{width:min(440px,100%)}
+  .marca h1{margin-top:clamp(40px,8vh,84px);max-width:12em}
+  .marca p{margin-top:16px}
+  .capa{position:relative;min-height:100%}
+  .capa img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 12%}
+
+  section{padding:clamp(80px,11vw,160px) var(--lado) 0}
+  .titulo{text-align:center;max-width:36em;margin:0 auto}
+  .titulo p{margin-top:14px}
+
+  .colecao{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2.4vw,36px);max-width:1180px;margin:clamp(44px,6vw,80px) auto 0;align-items:start}
+  .colecao figure:nth-child(2){margin-top:clamp(0px,6vw,88px)}
+  .colecao img{aspect-ratio:2/3;object-fit:cover}
+
+  .loja p{margin-top:24px}
+  .pecas{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);max-width:880px;margin:64px auto 0;border-top:1px solid var(--champanhe)}
+  .pecas li{font-family:Marcellus,serif;font-size:clamp(18px,1.8vw,23px);color:var(--vinho);text-align:center;padding:24px 8px;border-bottom:1px solid var(--champanhe)}
+
+  .visita{margin-top:clamp(80px,11vw,160px);padding-bottom:clamp(72px,9vw,128px);background:var(--vinho);color:var(--marfim);text-align:center}
+  .visita h2{color:var(--marfim)}
+  .visita .dados{display:grid;grid-template-columns:1fr 1fr;gap:48px;max-width:880px;margin:56px auto 0;align-items:center}
+  address{font-style:normal;font-size:19px;line-height:1.9}
+  address a{text-decoration:none}
+  table{width:100%;max-width:360px;margin:0 auto;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th{text-align:left;font-weight:400}
+  td{text-align:right}
+  th,td{padding:14px 0;border-bottom:1px solid rgba(179,154,114,.5)}
+  .visita .botao{border-color:var(--champanhe);color:var(--marfim)}
+  .visita .botao:hover,.visita .botao.cheio{background:var(--marfim);border-color:var(--marfim);color:var(--vinho)}
+  .visita a:focus-visible{outline-color:var(--marfim)}
+  .visita .acoes{margin-top:40px}
+  .mapa{display:block;width:100%;max-width:880px;height:clamp(300px,42vw,420px);margin:56px auto 0;border:0;background:var(--marfim)}
+
+  footer{text-align:center;padding:72px var(--lado) max(56px,env(safe-area-inset-bottom))}
+  footer img{width:min(240px,60%);margin:0 auto}
+  footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 40px;margin-top:40px}
+
+  @media(max-width:800px){
+    .abertura{display:flex;flex-direction:column;min-height:0}
+    .marca{display:contents}
+    .marca .logo{order:1;width:min(300px,72%);margin:36px auto 32px}
+    .capa{order:2;min-height:0;aspect-ratio:1500/1950}
+    .marca h1{order:3;margin:44px auto 0;padding:0 var(--lado);text-align:center}
+    .marca p{order:4;margin:14px auto 0;padding:0 var(--lado);text-align:center;max-width:26em}
+    .marca .acoes{order:5;margin:30px var(--lado) 0;flex-direction:column}
+    .marca .acoes .botao{width:100%}
+    .colecao{grid-template-columns:1fr 1fr;gap:12px;margin-left:calc(12px - var(--lado));margin-right:calc(12px - var(--lado))}
+    .colecao figure:first-child{grid-column:1/-1}
+    .colecao figure:nth-child(2){margin-top:0}
+    .pecas{grid-template-columns:1fr 1fr}
+    .visita .dados{grid-template-columns:1fr}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  .topo{text-align:center;padding:40px var(--lado) 0}
+  .topo img{width:min(280px,64%);margin:0 auto}
+  .topo h1{max-width:18em;margin:48px auto 0}
+  .topo p{max-width:34em;margin:18px auto 0}
+  .quatro{grid-template-columns:repeat(4,1fr)}
+  .quatro figure:nth-child(2){margin-top:0}
+  .tipos{max-width:34em;margin:0 auto;text-align:center}
+  .tipos h2+p{margin-top:14px}
+  .tipos h2:not(:first-child){margin-top:64px}
+  @media(max-width:800px){.colecao.quatro{grid-template-columns:1fr 1fr}.colecao.quatro figure:first-child{grid-column:auto}.topo+section{padding-top:56px}}
+</style>
+</head>
+<body>
+<main>
+  <header class="topo">
+    <a href="../"><img src="../img/logo.png" width="912" height="253" alt="Makro Boutique, página inicial"></a>
+    <h1>Vestidos de festa, plus size e do dia a dia em Candeias</h1>
+    <p>Loja de moda feminina no Centro de Candeias desde 1975.</p>
+    <div class="acoes"><a class="botao cheio" data-whats href="https://wa.me/5571994013315">Falar no WhatsApp</a><a class="discreto" href="#visite">Como chegar</a></div>
+  </header>
+  <section>
+    <div class="colecao quatro">
+      <figure><img src="../img/capa.jpg" alt="Vestido de festa longo azul royal"></figure>
+      <figure><img src="../img/pink.jpg" alt="Vestido de festa longo pink" loading=lazy></figure>
+      <figure><img src="../img/oliva.jpg" alt="Vestido de festa longo verde-oliva" loading=lazy></figure>
+      <figure><img src="../img/esmeralda.jpg" alt="Vestido de festa longo verde-esmeralda" loading=lazy></figure>
+    </div>
+  </section>
+  <section class="tipos">
+    <h2>Vestidos de festa</h2>
+    <p>Para casamento, formatura e aniversário, com opções também para o casamento no civil.</p>
+    <h2>Plus size</h2>
+    <p>Moda plus size para festa e para o dia a dia.</p>
+    <h2>Casual</h2>
+    <p>Vestidos e roupas para usar no dia a dia.</p>
+    <h2>Clientes da região</h2>
+    <p>Além de Candeias, a Makro recebe muitas clientes de Santo Amaro, São Sebastião do Passé, Madre de Deus e São Francisco do Conde. Antes de vir, fale com a gente pelo WhatsApp.</p>
+  </section>
+  <section class="visita" id="visite">
+    <h2>Visite a Makro</h2>
+    <div class="dados">
+      <address>
+        Rua Dois de Fevereiro, 51, Centro<br>
+        Candeias, Bahia, 43805-200<br>
+        <a href="tel:+5571994013315">(71) 99401-3315</a>
+      </address>
+      <table>
+        <tr><th scope="row">Segunda a sexta</th><td>8h às 18h30</td></tr>
+        <tr><th scope="row">Sábado</th><td>8h30 às 16h</td></tr>
+        <tr><th scope="row">Domingo</th><td>Fechado</td></tr>
+      </table>
+    </div>
+    <iframe class="mapa" title="Mapa com a localização da Makro Boutique" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q=Makro+Boutique,+Rua+Dois+de+Fevereiro,+51,+Candeias+-+BA&amp;z=17&amp;hl=pt-BR&amp;output=embed"></iframe>
+    <div class="acoes">
+      <a class="botao cheio" href="https://www.google.com/maps/search/?api=1&amp;query=Makro+Boutique&amp;query_place_id=ChIJX2f_DxRxFgcRQgX2-CS9t5Q">Como chegar</a>
+      <a class="botao" data-whats href="https://wa.me/5571994013315">Falar no WhatsApp</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <img src="../img/logo.png" width="912" height="253" alt="Makro Boutique" loading="lazy">
+  <nav>
+    <a class="discreto" href="https://www.instagram.com/makroboutiqueoficial/">Instagram</a>
+    <a class="discreto" data-whats href="https://wa.me/5571994013315">WhatsApp</a>
+    <a class="discreto" href="https://g.page/r/CUIF9vgkvbeUEBM/review">Avalie no Google</a>
+  </nav>
+</footer>
+
+<script>
+  // Mensagem que já vem escrita quando a cliente abre o WhatsApp
+  var texto = encodeURIComponent("Olá! Vim pelo site da Makro Boutique 🖤 quero saber mais sobre as novidades.");
+  document.querySelectorAll('[data-whats]').forEach(function (a) { a.href = "https://wa.me/5571994013315?text=" + texto; });
+</script>
+</body>
+</html>
